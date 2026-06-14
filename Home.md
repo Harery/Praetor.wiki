@@ -1,4 +1,20 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Harery/Praetor/main/assets/logo.svg" alt="PRAETOR" width="120">
+
 # Welcome to the Praetor Wiki
+
+### One prompt into your LLM. 18 autonomous experts audit your entire codebase. Zero hallucinations.
+
+[![v2.9.0](https://img.shields.io/badge/v2.9.0-Stable-00f2fe?style=flat)](https://github.com/Harery/Praetor/releases)
+[![npm](https://img.shields.io/npm/v/praetor-audit-kit?style=flat)](https://www.npmjs.com/package/praetor-audit-kit)
+[![18 Agents](https://img.shields.io/badge/18-Expert_Agents-a855f7?style=flat)](https://github.com/Harery/Praetor/wiki/The-18-Expert-Agents)
+[![13 Tools](https://img.shields.io/badge/13-Agentic_Tools-6366f1?style=flat)](https://github.com/Harery/Praetor/wiki/Quick-Start-Guide)
+[![MIT](https://img.shields.io/badge/license-MIT-DFBA73?style=flat)](https://github.com/Harery/Praetor/blob/main/LICENSE)
+
+</div>
+
+---
 
 **Praetor** is an autonomous multi-agent orchestration framework designed to audit codebases and generate production-readiness packages.
 

@@ -31,20 +31,23 @@ This downloads the prompt kit and displays the quick start guide. Then:
 4. Copy from the `═══` line, paste into your LLM with your source URL
 5. Reply `continue` when prompted
 
-## Option C: Agentic Tool Install (Claude Code, OpenCode, Cursor)
+## Option C: Agentic Tool Install (13 Tools Supported)
 
 ```bash
-npx praetor-audit-kit --install            # auto-detect & install to all
+npx praetor-audit-kit --install            # auto-detect & install to all detected tools
 npx praetor-audit-kit --install "OpenCode" # specific tool
 ```
+
+Supported: Claude Code, OpenCode, Cursor, Windsurf, GitHub Copilot, Cline, Amazon Q Developer, Gemini CLI, Aider, Continue.dev, Codex CLI, Roo Code, Sourcegraph Cody
 
 Then simply say: `audit my codebase for production readiness`
 
 **Other CLI commands:**
 
 ```bash
+npx praetor-audit-kit                      # interactive TUI menu
 npx praetor-audit-kit --scope biz          # show Business scope details
-npx praetor-audit-kit --scope 2-4          # show range of scopes
+npx praetor-audit-kit --drill eng 1        # drill into a sub-scope
 npx praetor-audit-kit --check              # pre-flight checks
 npx praetor-audit-kit --update             # update to latest from npm
 npx praetor-audit-kit --uninstall          # remove from all tools
