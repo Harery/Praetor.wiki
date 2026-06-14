@@ -8,12 +8,14 @@ By utilizing **18 autonomous expert agents** under the strict review of a **4-Ju
 
 ## 📦 Installation
 
-| Method | Command / Link |
-|:---|:---|
-| **npm** | `npx praetor-audit-kit` |
-| **GitHub Release** | [Download v2.8.2](https://github.com/Harery/Praetor/releases/tag/v2.8.2) |
-| **Claude Code** | `claude skill install Skill/praetor.skill` |
-| **Direct** | Copy `prompt/00-orchestrator/MASTER_PROMPT.md` into your LLM context |
+| Method | Command / Link | Notes |
+|:---|:---|:---|
+| **npm** | `npx praetor-audit-kit` | |
+| **Install to tools** | `npx praetor-audit-kit --install` | Auto-detects 13 agentic tools (Claude Code, OpenCode, Cursor, Windsurf, GitHub Copilot, Cline, Amazon Q, Gemini CLI, Aider, Continue.dev, Codex CLI, Roo Code, Sourcegraph Cody) |
+| **GitHub Release** | [Download v2.9.0](https://github.com/Harery/Praetor/releases/tag/v2.9.0) | |
+| **Scope selection** | `npx praetor-audit-kit --scope biz` | Number, alias, or range |
+| **Uninstall** | `npx praetor-audit-kit --uninstall` | Removes from all tools |
+| **Direct** | Copy `prompt/00-orchestrator/MASTER_PROMPT.md` into your LLM context | |
 
 ---
 
