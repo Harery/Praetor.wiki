@@ -1,20 +1,4 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Harery/Praetor/main/assets/logo.svg" alt="PRAETOR" width="120">
-
 # Welcome to the Praetor Wiki
-
-### One prompt into your LLM. 18 autonomous experts audit your entire codebase. Zero hallucinations.
-
-[![v2.9.0](https://img.shields.io/badge/v2.9.0-Stable-00f2fe?style=flat)](https://github.com/Harery/Praetor/releases)
-[![npm](https://img.shields.io/npm/v/praetor-audit-kit?style=flat)](https://www.npmjs.com/package/praetor-audit-kit)
-[![18 Agents](https://img.shields.io/badge/18-Expert_Agents-a855f7?style=flat)](https://github.com/Harery/Praetor/wiki/The-18-Expert-Agents)
-[![13 Tools](https://img.shields.io/badge/13-Agentic_Tools-6366f1?style=flat)](https://github.com/Harery/Praetor/wiki/Quick-Start-Guide)
-[![MIT](https://img.shields.io/badge/license-MIT-DFBA73?style=flat)](https://github.com/Harery/Praetor/blob/main/LICENSE)
-
-</div>
-
----
 
 **Praetor** is an autonomous multi-agent orchestration framework designed to audit codebases and generate production-readiness packages.
 
@@ -27,11 +11,10 @@ By utilizing **18 autonomous expert agents** under the strict review of a **4-Ju
 | Method | Command / Link | Notes |
 |:---|:---|:---|
 | **npm** | `npx praetor-audit-kit` | |
-| **Install to tools** | `npx praetor-audit-kit --install` | Auto-detects 13 agentic tools (Claude Code, OpenCode, Cursor, Windsurf, GitHub Copilot, Cline, Amazon Q, Gemini CLI, Aider, Continue.dev, Codex CLI, Roo Code, Sourcegraph Cody) |
-| **GitHub Release** | [Download v2.9.0](https://github.com/Harery/Praetor/releases/tag/v2.9.0) | |
+| **Install to tools** | `npx praetor-audit-kit --install` | Claude Code, OpenCode, Cursor |
+| **GitHub Release** | [Download v2.9.2](https://github.com/Harery/Praetor/releases/tag/v2.9.2) | |
 | **Scope selection** | `npx praetor-audit-kit --scope biz` | Number, alias, or range |
 | **Uninstall** | `npx praetor-audit-kit --uninstall` | Removes from all tools |
-| **Direct** | Copy `prompt/00-orchestrator/MASTER_PROMPT.md` into your LLM context | |
 
 ---
 
